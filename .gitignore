@@ -1,0 +1,8 @@
+/target
+*.log
+*.old
+__pycache__/
+*.pyc
+/dist
+/installer/output
+/.venv
