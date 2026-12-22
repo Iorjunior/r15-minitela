@@ -13,7 +13,9 @@
     <a href="LICENSE">Licença MIT</a>
   </p>
   <br />
-  <img src="assets/preview.png" alt="Prévia da tela de métricas do R15 Minitela (240x240)" width="240" height="240" />
+  <img src="assets/demo.gif" alt="R15 Minitela funcionando ao vivo na tela auxiliar do Positivo Vision R15" width="260" />
+  &nbsp;&nbsp;
+  <img src="assets/preview.png" alt="Prévia digital do layout de métricas 240x240 do R15 Minitela" width="240" height="240" />
 </div>
 
 ---
